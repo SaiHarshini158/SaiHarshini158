@@ -2,13 +2,12 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B12,45:111827,100:312E81&height=220&section=header&text=SAI%20HARSHINI&fontSize=52&fontColor=F8FAFC&fontAlignY=38&desc=AI%20%26%20MACHINE%20LEARNING%20%7C%20DATA%20SCIENCE&descSize=16&descColor=A5B4FC&descAlignY=60&animation=fadeIn" alt="Sai Harshini — AI, machine learning and data science"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B12,45:111827,100:312E81&height=220&section=header&text=SAI%20HARSHINI&fontSize=52&fontColor=F8FAFC&fontAlignY=38&desc=AI%20%2B%20DATA%20SCIENCE&descSize=16&descColor=A5B4FC&descAlignY=60&animation=fadeIn" alt="Sai Harshini — AI and data science"/>
 
 <br/>
 
 <a href="https://github.com/SaiHarshini158"><img src="https://img.shields.io/badge/GitHub-SaiHarshini158-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="https://github.com/SaiHarshini158?tab=followers"><img src="https://img.shields.io/github/followers/SaiHarshini158?style=for-the-badge&color=4F46E5&label=FOLLOWERS" alt="GitHub followers"/></a>
-<img src="https://komarev.com/ghpvc/?username=SaiHarshini158&style=for-the-badge&color=4F46E5&label=PROFILE+VIEWS" alt="Profile views"/>
 
 <br/><br/>
 
