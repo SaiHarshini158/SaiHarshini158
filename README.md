@@ -78,6 +78,16 @@ Building intelligent solutions, exploring data, and turning ideas into working a
 
 ---
 
+## 🧊 3D Contribution Activity
+
+<div align="center">
+
+![3D animated contribution graph](./profile-3d-contrib/profile-green-animate.svg)
+
+</div>
+
+---
+
 ## 📊 GitHub Analytics
 
 <div align="center">
